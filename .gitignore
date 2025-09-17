@@ -1,0 +1,39 @@
+# Visual Studio / .NET
+bin/
+obj/
+*.user
+*.suo
+*.log
+*.vs
+.vscode/
+*.vscode/
+
+# Rider
+.idea/
+
+# EF Migrations
+*.snap
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+*.venv
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
+*.env
+
+# PostgreSQL
+*.pgsql
